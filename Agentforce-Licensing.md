@@ -1,1 +1,1 @@
-### The licenses required to use Agentforce in your Salesforce Org
+### The Licenses Required to use Agentforce in your Salesforce Org
